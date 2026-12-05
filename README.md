@@ -25,7 +25,7 @@ gorkha/
 
 The 2-D slip PSDs of the 465 finite-fault models (`PSD_combined_new_5km.mat`: 1 x 465 cell array of
 256 x 256 log10 PSDs on the 5-km grid, zero wavenumber at pixel (129, 129)) are too large for GitHub and
-are archived separately (link to be added). Row k of both spreadsheets in `data/` describes PSD k.
+are archived on Zenodo: https://doi.org/10.5281/zenodo.24866719. Row k of both spreadsheets in `data/` describes PSD k.
 
 ### Generators
 
@@ -41,7 +41,7 @@ of draws from the four generators.
 Domain 83-86.78 E, 26-30.12 N, 0-80 km (UTM zone 44), 3.26 million elements, 1-D crust
 (Yu 1995), ETOPO1 topography, no attenuation, shortest resolved period 1.48 s. Stations: KATNP, KTP, PTN,
 THM, TVU (Kathmandu valley). The recorded ground motions are not redistributed here: see Takai et al.
-(2016) and Dixit et al. (2015). The synthetic seismograms are not included in this repository.
+(2016) and Dixit et al. (2015). The synthetic seismograms of all runs are archived on Zenodo with the PSD database: https://doi.org/10.5281/zenodo.24866719.
 
 ## Third-party data
 
