@@ -1,0 +1,26 @@
+# number of interfaces
+ 3
+#
+# We describe each interface below, structured as a 2D-grid, with several parameters : 
+# number of points along XI and ETA, minimal XI ETA coordinates 
+# and spacing between points which must be constant.
+# Then the records contain the Z coordinates of the NXI x NETA points.
+#
+# interface number 1 (moho)
+ .false. 2 2 82.d0 25.d0 5.0d0 5.0d0
+ interface1.dat
+# interface number 2
+ .false. 2 2 82.d0 25.d0 5.0d0 5.0d0
+ interface2.dat
+# interface number 3
+ .false. 361 361 82.d0 25.d0 0.0166d0 0.0166d0
+ interface3.dat
+#
+# for each layer, we give the number of spectral elements in the vertical direction
+# layer number 1 (bottom layer)
+20
+# layer number 2
+35
+# layer number 3 (top layer)
+20
+
